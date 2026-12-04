@@ -8,6 +8,14 @@
   <meta name="theme-color" content="#071B2E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    rel="preload"
+    as="image"
+    href="assets/optimized/hero-clinic-desktop.webp"
+    imagesrcset="assets/optimized/hero-clinic-mobile.webp 900w, assets/optimized/hero-clinic-desktop.webp 1376w"
+    imagesizes="100vw"
+    fetchpriority="high"
+  >
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
@@ -60,10 +68,15 @@
     <section class="hero" id="inicio" aria-labelledby="hero-title">
       <div class="hero-media" aria-hidden="true">
         <img
-          src="assets/images/hero-clinic.jpg"
+          src="assets/optimized/hero-clinic-desktop.webp"
+          srcset="assets/optimized/hero-clinic-mobile.webp 900w, assets/optimized/hero-clinic-desktop.webp 1376w"
+          sizes="100vw"
           alt=""
           class="hero-img"
+          width="1376"
+          height="768"
           fetchpriority="high"
+          decoding="async"
         >
         <div class="hero-scrim"></div>
       </div>
@@ -399,11 +412,12 @@
 
           <figure class="dental-figure">
             <img
-              src="sorisso.webp"
+              src="assets/optimized/sorisso.webp"
               alt="Paciente realizando avaliação odontológica na FortClin"
-              width="960"
-              height="360"
+              width="1000"
+              height="319"
               loading="lazy"
+              decoding="async"
             >
           </figure>
         </div>
@@ -515,11 +529,12 @@
 
           <figure class="services-figure">
             <img
-              src="img-20261014-102010.webp"
+              src="assets/optimized/img-20261014-102010.webp"
               alt="Médica atendendo paciente em consultório da FortClin"
-              width="720"
-              height="480"
+              width="900"
+              height="506"
               loading="lazy"
+              decoding="async"
             >
             <figcaption>Atendimento próximo e humanizado em consultórios equipados para resolver sua necessidade com clareza.</figcaption>
           </figure>
@@ -564,7 +579,7 @@
           tabindex="0"
         >
           <article class="structure-card">
-            <img src="img-20261019-082056.webp" alt="Recepção principal da FortClin Hospital Dia com painel de senhas e sala de espera ampla" loading="lazy">
+            <img src="assets/optimized/img-20261019-082056.webp" alt="Recepção principal da FortClin Hospital Dia com painel de senhas e sala de espera ampla" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Recepção principal</h3>
               <p>Ambiente amplo, climatizado e organizado com painel de chamadas para agilizar seu atendimento.</p>
@@ -572,7 +587,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-095908.webp" alt="Equipe de recepção atendendo pacientes na FortClin" loading="lazy">
+            <img src="assets/optimized/img-20261014-095908.webp" alt="Equipe de recepção atendendo pacientes na FortClin" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Acolhimento ágil</h3>
               <p>Equipe dedicada na recepção para check-in rápido de consultas, exames e associados FortClub.</p>
@@ -580,7 +595,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-102010.webp" alt="Médica em consulta com paciente em consultório moderno da FortClin" loading="lazy">
+            <img src="assets/optimized/img-20261014-102010.webp" alt="Médica em consulta com paciente em consultório moderno da FortClin" width="900" height="506" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Consultórios médicos</h3>
               <p>Atendimento humanizado com especialistas em mais de 30 áreas médicas.</p>
@@ -588,7 +603,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-104459.webp" alt="Médico analisando resultados com paciente em consultório" loading="lazy">
+            <img src="assets/optimized/img-20261014-104459.webp" alt="Médico analisando resultados com paciente em consultório" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Acompanhamento completo</h3>
               <p>Avaliação detalhada de exames e histórico clínico com tempo dedicado a cada paciente.</p>
@@ -596,7 +611,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-084849.webp" alt="Corredor interno e sala de espera próxima aos consultórios da FortClin" loading="lazy">
+            <img src="assets/optimized/img-20261014-084849.webp" alt="Corredor interno e sala de espera próxima aos consultórios da FortClin" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Espera dos consultórios</h3>
               <p>Poltronas confortáveis e acesso sinalizado direto às salas de atendimento.</p>
@@ -604,7 +619,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-095443.webp" alt="Consultório de oftalmologia com equipamento digital auto-refrator" loading="lazy">
+            <img src="assets/optimized/img-20261014-095443.webp" alt="Consultório de oftalmologia com equipamento digital auto-refrator" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Oftalmologia equipada</h3>
               <p>Equipamentos digitais modernos para diagnóstico preciso da saúde ocular.</p>
@@ -612,7 +627,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-110334.webp" alt="Médico oftalmologista examinando paciente em lâmpada de fenda" loading="lazy">
+            <img src="assets/optimized/img-20261014-110334.webp" alt="Médico oftalmologista examinando paciente em lâmpada de fenda" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Exames oftalmológicos</h3>
               <p>Avaliação minuciosa com biomicroscopia e equipamentos de alta definição.</p>
@@ -620,7 +635,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-110428.webp" alt="Paciente realizando exame de refração ocular na FortClin" loading="lazy">
+            <img src="assets/optimized/img-20261014-110428.webp" alt="Paciente realizando exame de refração ocular na FortClin" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Exame de grau e visão</h3>
               <p>Refração completa realizada na própria unidade com agendamento descomplicado.</p>
@@ -628,7 +643,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-115256.webp" alt="Dentista realizando atendimento odontológico em paciente na FortClin" loading="lazy">
+            <img src="assets/optimized/img-20261014-115256.webp" alt="Dentista realizando atendimento odontológico em paciente na FortClin" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Atendimento odontológico</h3>
               <p>Avaliação odontológica gratuita e equipe completa para cuidar do seu sorriso.</p>
@@ -636,7 +651,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-093912.webp" alt="Consultório odontológico iluminado e equipado com cadeira moderna" loading="lazy">
+            <img src="assets/optimized/img-20261014-093912.webp" alt="Consultório odontológico iluminado e equipado com cadeira moderna" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Consultório de odontologia</h3>
               <p>Sala dedicada para prevenção, restaurações, ortodontia, próteses e implantes.</p>
@@ -644,7 +659,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-114252.webp" alt="Sala de coleta laboratorial e medicação com poltronas reclináveis" loading="lazy">
+            <img src="assets/optimized/img-20261014-114252.webp" alt="Sala de coleta laboratorial e medicação com poltronas reclináveis" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Sala de coleta e medicação</h3>
               <p>Poltronas reclináveis e estrutura preparada para coleta de exames e aplicações.</p>
@@ -652,7 +667,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-120755.webp" alt="Sala de procedimentos clínicos e observação do Hospital Dia" loading="lazy">
+            <img src="assets/optimized/img-20261014-120755.webp" alt="Sala de procedimentos clínicos e observação do Hospital Dia" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Sala de procedimentos</h3>
               <p>Estrutura de Hospital Dia equipada para procedimentos ambulatoriais e observação.</p>
@@ -660,7 +675,7 @@
           </article>
 
           <article class="structure-card">
-            <img src="img-20261014-120639.webp" alt="Sala interna de reuniões e planejamento da equipe FortClin" loading="lazy">
+            <img src="assets/optimized/img-20261014-120639.webp" alt="Sala interna de reuniões e planejamento da equipe FortClin" width="760" height="428" loading="lazy" decoding="async">
             <div class="structure-card-body">
               <h3>Gestão e planejamento</h3>
               <p>Espaço interno de coordenação clínica voltado à qualidade do atendimento.</p>
@@ -705,11 +720,12 @@
 
           <figure class="how-figure">
             <img
-              src="assets/images/family-health.jpg"
+              src="assets/optimized/family-health.webp"
               alt="Família saindo satisfeita após atendimento médico na FortClin"
-              width="720"
-              height="480"
+              width="1000"
+              height="671"
               loading="lazy"
+              decoding="async"
             >
           </figure>
         </div>
