@@ -1,0 +1,853 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FortClin Hospital Dia | Até 70% de desconto com o Cartão FortClub em São José do Rio Preto</title>
+  <meta name="description" content="FortClin Hospital Dia em São José do Rio Preto. Mais de 30 especialidades médicas, exames com até 70% de desconto, avaliação odontológica gratuita e cartão FortClub por R$ 33/mês.">
+  <meta name="theme-color" content="#071B2E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#conteudo-principal">Pular para o conteúdo principal</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="brand-link" aria-label="FortClin Hospital Dia, página inicial">
+        <img src="logo.webp" alt="FortClin Hospital Dia" class="brand-logo" width="168" height="52">
+      </a>
+
+      <nav class="desktop-nav" aria-label="Navegação principal">
+        <a href="#economia">Economia 70%</a>
+        <a href="#fortclub">FortClub</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#estrutura">Estrutura</a>
+        <a href="#unidade">Unidade</a>
+        <a href="#fortclub" class="nav-cta">Assinar FortClub</a>
+      </nav>
+
+      <button
+        type="button"
+        class="menu-toggle"
+        id="menu-toggle"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+        aria-label="Abrir menu de navegação"
+      >
+        <span class="menu-toggle-bar"></span>
+        <span class="menu-toggle-bar"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Navegação móvel" hidden>
+      <div class="container mobile-nav-inner">
+        <a href="#economia" class="mobile-nav-link">Economia de até 70%</a>
+        <a href="#fortclub" class="mobile-nav-link">Comprar cartão FortClub (R$ 33/mês)</a>
+        <a href="#servicos" class="mobile-nav-link">Especialidades e exames</a>
+        <a href="#avaliacao-odonto" class="mobile-nav-link">Avaliação odontológica gratuita</a>
+        <a href="#estrutura" class="mobile-nav-link">Nossa estrutura</a>
+        <a href="#unidade" class="mobile-nav-link">Unidade e dúvidas</a>
+        <a href="#fortclub" class="btn btn-primary mobile-nav-cta">Assinar FortClub agora</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="conteudo-principal">
+    <!-- 1. Full-bleed photographic hero -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/images/hero-clinic.jpg"
+          alt=""
+          class="hero-img"
+          fetchpriority="high"
+        >
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-copy">
+          <h1 id="hero-title">Saúde de qualidade com até 70% de desconto no FortClub.</h1>
+          <p class="hero-subtitle">
+            Mais de 30 especialidades médicas, exames e avaliação odontológica gratuita em São José do Rio Preto. Consultas a partir de R$ 30.
+          </p>
+          <div class="hero-action">
+            <a href="#economia" class="btn btn-primary">Simular economia de até 70%</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Interactive FortClub Savings Calculator (Single R$ 33/mês plan + 70% discount emphasis) -->
+    <section class="section section-light" id="economia" aria-labelledby="economia-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="economia-title">Economize até 70% em consultas, exames e odontologia</h2>
+          <p class="section-intro">
+            Com o plano único FortClub de R$ 33,00 por mês, você e sua família têm até 70% de desconto na FortClin. Ajuste os controles abaixo para ver quanto deixa de gastar no ano.
+          </p>
+        </div>
+
+        <div class="calculator-shell">
+          <div class="calculator-controls">
+            <div class="single-plan-banner">
+              <div class="single-plan-copy">
+                <h3>Plano único FortClub Família</h3>
+                <p>Cobertura para titular, cônjuge e filhos até 18 anos, sem carência para benefícios em vida e até 70% de desconto.</p>
+              </div>
+              <strong class="single-plan-price tabular">R$ 33,00/mês</strong>
+            </div>
+
+            <div class="slider-list">
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="range-consultas" class="control-label">Consultas médicas no ano</label>
+                  <output id="out-consultas" for="range-consultas" class="slider-value tabular">6 consultas</output>
+                </div>
+                <input type="range" id="range-consultas" min="0" max="18" value="6" step="1">
+                <p class="slider-meta">De R$ 180 no particular para a partir de R$ 30 com o cartão FortClub.</p>
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="range-exames" class="control-label">Exames laboratoriais e de imagem</label>
+                  <output id="out-exames" for="range-exames" class="slider-value tabular">4 exames</output>
+                </div>
+                <input type="range" id="range-exames" min="0" max="16" value="4" step="1">
+                <p class="slider-meta">Até 70% de desconto em ultrassom, raio-X, tomografia, ressonância e análises clínicas.</p>
+              </div>
+
+              <div class="slider-item">
+                <div class="slider-top">
+                  <label for="range-odonto" class="control-label">Procedimentos odontológicos</label>
+                  <output id="out-odonto" for="range-odonto" class="slider-value tabular">2 procedimentos</output>
+                </div>
+                <input type="range" id="range-odonto" min="0" max="10" value="2" step="1">
+                <p class="slider-meta">Avaliação odontológica 100% gratuita e até 70% de economia em tratamentos.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="calculator-summary" aria-live="polite">
+            <div class="summary-block summary-savings">
+              <span class="summary-label">Economia estimada em 12 meses</span>
+              <strong class="summary-hero-number tabular" id="res-economia">R$ 1.428,00</strong>
+              <p class="summary-note" id="res-payback">
+                Com esse uso, o cartão FortClub gera 60% de economia real já descontando as 12 mensalidades de R$ 33,00.
+              </p>
+            </div>
+
+            <dl class="ledger">
+              <div class="ledger-row">
+                <dt>Gasto estimado no particular</dt>
+                <dd class="tabular" id="res-particular">R$ 2.400,00</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Atendimentos com até 70% de desconto</dt>
+                <dd class="tabular" id="res-servicos-club">R$ 576,00</dd>
+              </div>
+              <div class="ledger-row">
+                <dt>Mensalidades FortClub (12 × R$ 33,00)</dt>
+                <dd class="tabular" id="res-mensalidade">R$ 396,00</dd>
+              </div>
+              <div class="ledger-row ledger-total">
+                <dt>Total anual com FortClub</dt>
+                <dd class="tabular" id="res-total-club">R$ 972,00</dd>
+              </div>
+            </dl>
+
+            <button type="button" class="btn btn-primary btn-full" id="btn-usar-plano-simulado">
+              Garantir meu FortClub por R$ 33/mês
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FortClub Direct Purchase & Consultant Flow -->
+    <section class="section section-tinted" id="fortclub" aria-labelledby="fortclub-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="fortclub-title">Compre seu cartão FortClub ou fale com um consultor</h2>
+          <p class="section-intro">
+            Por apenas R$ 33,00 por mês, garanta até 70% de desconto na FortClin. Faça sua pré-adesão online agora ou continue a compra com um consultor pelo WhatsApp.
+          </p>
+        </div>
+
+        <div class="fortclub-grid">
+          <!-- Left: Interactive Card Preview + Benefits -->
+          <div class="fortclub-showcase">
+            <div class="card-stage" id="card-stage">
+              <div class="fortclub-card" id="fortclub-card" aria-label="Pré-visualização do cartão digital FortClub">
+                <div class="fc-card-top">
+                  <img src="logo.webp" alt="FortClin" class="fc-card-logo" width="118" height="36">
+                  <span class="fc-card-program">FortClub</span>
+                </div>
+
+                <div class="fc-card-middle">
+                  <span class="fc-card-plan-name">Até 70% de desconto</span>
+                  <span class="fc-card-price tabular">R$ 33,00/mês</span>
+                </div>
+
+                <div class="fc-card-bottom">
+                  <div class="fc-card-holder">
+                    <span class="fc-card-caption">Titular</span>
+                    <strong id="preview-holder-name">Seu nome completo</strong>
+                  </div>
+                  <div class="fc-card-meta">
+                    <span class="fc-card-caption">Cobertura</span>
+                    <strong>Titular + dependentes</strong>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="benefits-block">
+              <h3>Vantagens do cartão FortClub (R$ 33,00/mês)</h3>
+              <ul class="benefits-list">
+                <li>Até 70% de desconto em exames laboratoriais, exames de imagem e procedimentos clínicos.</li>
+                <li>Consultas médicas presenciais na FortClin a partir de R$ 30,00 em mais de 30 especialidades.</li>
+                <li>Avaliação odontológica 100% gratuita e descontos especiais em tratamentos e implantes.</li>
+                <li>Telemedicina 24 horas inclusa para o titular, de qualquer lugar do Brasil.</li>
+                <li>Plano único familiar para titular, cônjuge e filhos até 18 anos, sem carência para benefícios em vida.</li>
+              </ul>
+              <p class="legal-note">
+                Aviso importante: o FortClub não é um plano de saúde, mas um clube de benefícios e assistência com descontos reais em consultas, exames, odontologia e telemedicina.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right: Segmented Direct Checkout / Consultant Form -->
+          <div class="fortclub-panel">
+            <div class="mode-tabs" role="tablist" aria-label="Forma de contratação do FortClub">
+              <button
+                type="button"
+                role="tab"
+                id="tab-comprar"
+                aria-selected="true"
+                aria-controls="panel-comprar"
+                class="mode-tab is-active"
+              >
+                Comprar online
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-consultor"
+                aria-selected="false"
+                aria-controls="panel-consultor"
+                class="mode-tab"
+              >
+                Falar com consultor
+              </button>
+            </div>
+
+            <!-- Panel 1: Direct Purchase (Single R$ 33/mês plan) -->
+            <div id="panel-comprar" role="tabpanel" aria-labelledby="tab-comprar" class="mode-panel">
+              <form id="form-comprar" novalidate>
+                <div class="checkout-plan-box">
+                  <div class="plan-option-body">
+                    <strong>FortClub Família (plano único)</strong>
+                    <span class="plan-option-desc">Titular, cônjuge e filhos até 18 anos, até 70% de desconto</span>
+                  </div>
+                  <span class="plan-option-price tabular">R$ 33,00/mês</span>
+                </div>
+
+                <div class="form-grid">
+                  <div class="field field-full">
+                    <label for="buyer-name">Nome completo</label>
+                    <input type="text" id="buyer-name" name="name" autocomplete="name" placeholder="Ex.: Maria Aparecida Silva" required>
+                  </div>
+
+                  <div class="field">
+                    <label for="buyer-cpf">CPF</label>
+                    <input type="text" id="buyer-cpf" name="cpf" inputmode="numeric" maxlength="14" placeholder="000.000.000-00" required>
+                  </div>
+
+                  <div class="field">
+                    <label for="buyer-phone">WhatsApp</label>
+                    <input type="tel" id="buyer-phone" name="phone" inputmode="tel" maxlength="15" placeholder="(17) 99999-9999" required>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="buyer-email">E-mail</label>
+                    <input type="email" id="buyer-email" name="email" autocomplete="email" placeholder="seuemail@exemplo.com.br" required>
+                  </div>
+                </div>
+
+                <fieldset class="payment-picker">
+                  <legend class="control-label">Forma de pagamento preferida</legend>
+                  <div class="segmented-control" role="radiogroup">
+                    <input type="radio" name="payment-method" id="pay-card" value="Cartão de crédito recorrente" checked>
+                    <label for="pay-card">Cartão de crédito</label>
+                    <input type="radio" name="payment-method" id="pay-pix" value="PIX">
+                    <label for="pay-pix">PIX</label>
+                  </div>
+                </fieldset>
+
+                <p class="form-error" id="buy-error" role="alert" hidden></p>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                  Continuar compra do FortClub
+                </button>
+              </form>
+
+              <div class="checkout-success" id="buy-success" hidden>
+                <h3>Pré-adesão pronta para ativação</h3>
+                <p id="buy-success-text"></p>
+                <dl class="ledger ledger-compact" id="buy-summary-list"></dl>
+                <div class="success-actions">
+                  <a href="https://www.fortclub.com.br/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="btn-portal-fortclub">
+                    Finalizar pagamento no portal FortClub
+                  </a>
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="text-link" id="btn-whatsapp-confirmacao">
+                    Prefere concluir agora com um consultor pelo WhatsApp? Enviar meus dados
+                  </a>
+                  <button type="button" class="text-link-btn" id="btn-editar-compra">Editar dados</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Panel 2: Speak with Consultant -->
+            <div id="panel-consultor" role="tabpanel" aria-labelledby="tab-consultor" class="mode-panel" hidden>
+              <form id="form-consultor" novalidate>
+                <p class="panel-intro">
+                  Um consultor do FortClub responde pelo WhatsApp ou telefone para explicar os descontos de até 70%, incluir dependentes e concluir sua adesão de R$ 33,00/mês.
+                </p>
+
+                <div class="form-grid">
+                  <div class="field field-full">
+                    <label for="lead-name">Seu nome</label>
+                    <input type="text" id="lead-name" name="leadName" autocomplete="name" placeholder="Como podemos te chamar?" required>
+                  </div>
+
+                  <div class="field">
+                    <label for="lead-phone">Seu WhatsApp</label>
+                    <input type="tel" id="lead-phone" name="leadPhone" inputmode="tel" maxlength="15" placeholder="(17) 99999-9999" required>
+                  </div>
+
+                  <div class="field">
+                    <label for="lead-period">Melhor horário</label>
+                    <select id="lead-period" name="leadPeriod">
+                      <option value="Qualquer horário">Qualquer horário</option>
+                      <option value="Manhã (08h às 12h)">Manhã (08h às 12h)</option>
+                      <option value="Tarde (13h às 18h)">Tarde (13h às 18h)</option>
+                    </select>
+                  </div>
+
+                  <div class="field field-full">
+                    <label for="lead-topic">Como podemos ajudar?</label>
+                    <select id="lead-topic" name="leadTopic">
+                      <option value="Quero contratar o cartão FortClub (R$ 33/mês)">Quero contratar o cartão FortClub (R$ 33,00/mês)</option>
+                      <option value="Quero tirar dúvidas sobre os descontos de até 70% e dependentes">Tirar dúvidas sobre descontos de até 70% e dependentes</option>
+                      <option value="Quero agendar consulta na FortClin e aderir ao FortClub">Agendar consulta na FortClin e já aderir ao cartão</option>
+                      <option value="Quero agendar minha avaliação odontológica gratuita">Agendar minha avaliação odontológica gratuita</option>
+                    </select>
+                  </div>
+                </div>
+
+                <p class="form-error" id="lead-error" role="alert" hidden></p>
+
+                <button type="submit" class="btn btn-primary btn-full">
+                  Iniciar conversa com consultor
+                </button>
+              </form>
+
+              <div class="checkout-success" id="lead-success" hidden>
+                <h3>Atendimento encaminhado</h3>
+                <p id="lead-success-text"></p>
+                <div class="success-actions">
+                  <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" id="btn-open-whatsapp-lead">
+                    Abrir WhatsApp da central FortClub
+                  </a>
+                  <p class="legal-note">
+                    Se preferir ligar, nossa central atende no telefone <a href="tel:+551732143788" class="inline-link tabular">(17) 3214-3788</a>.
+                  </p>
+                  <button type="button" class="text-link-btn" id="btn-novo-contato">Enviar outra mensagem</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Free Dental Evaluation Spotlight (using user's sorisso.webp) -->
+    <section class="section section-dark dental-spotlight" id="avaliacao-odonto" aria-labelledby="odonto-title">
+      <div class="container">
+        <div class="dental-grid">
+          <div class="dental-copy">
+            <h2 id="odonto-title">Avaliação odontológica 100% gratuita na FortClin</h2>
+            <p class="dental-text">
+              Cuide do seu sorriso sem custo inicial. Agende sua avaliação odontológica gratuita com nossos dentistas para receber um diagnóstico completo e plano de tratamento acessível em limpeza, restaurações, canal, ortodontia, próteses e implantes.
+            </p>
+            <p class="dental-subtext">
+              Com o cartão FortClub, você também garante condições exclusivas e até 70% de desconto na continuidade dos seus tratamentos.
+            </p>
+            <a
+              href="https://wa.me/551732148151?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20minha%20avalia%C3%A7%C3%A3o%20odontol%C3%B3gica%20gratuita%20na%20FortClin."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Agendar avaliação gratuita
+            </a>
+          </div>
+
+          <figure class="dental-figure">
+            <img
+              src="sorisso.webp"
+              alt="Paciente realizando avaliação odontológica na FortClin"
+              width="960"
+              height="360"
+              loading="lazy"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Services, Specialties, Exams, Dentistry & Surgeries -->
+    <section class="section section-light" id="servicos" aria-labelledby="servicos-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="servicos-title">Atendimento completo em um só lugar</h2>
+          <p class="section-intro">
+            Na FortClin você resolve consultas médicas, exames, odontologia e cirurgias com agilidade. Associados FortClub economizam até 70% em cada etapa.
+          </p>
+        </div>
+
+        <div class="services-layout">
+          <div class="services-main">
+            <div class="service-tabs" role="tablist" aria-label="Categorias de atendimento da FortClin">
+              <button type="button" role="tab" class="service-tab is-active" aria-selected="true" data-service-tab="especialidades">
+                Especialidades médicas
+              </button>
+              <button type="button" role="tab" class="service-tab" aria-selected="false" data-service-tab="exames">
+                Exames e imagem
+              </button>
+              <button type="button" role="tab" class="service-tab" aria-selected="false" data-service-tab="odontologia">
+                Odontologia
+              </button>
+              <button type="button" role="tab" class="service-tab" aria-selected="false" data-service-tab="cirurgias">
+                Cirurgias e Telemedicina
+              </button>
+            </div>
+
+            <div class="service-panel" id="service-panel-especialidades" data-service-panel="especialidades">
+              <p class="service-highlight">
+                Mais de 30 especialidades com agendamento rápido e consultas a partir de R$ 30,00 para associados FortClub.
+              </p>
+              <ul class="directory-grid">
+                <li>Clínico Geral</li>
+                <li>Cardiologia</li>
+                <li>Ginecologia e Obstetrícia</li>
+                <li>Pediatria</li>
+                <li>Ortopedia e Traumatologia</li>
+                <li>Dermatologia</li>
+                <li>Oftalmologia</li>
+                <li>Endocrinologia</li>
+                <li>Neurologia</li>
+                <li>Urologia</li>
+                <li>Gastroenterologia</li>
+                <li>Otorrinolaringologia</li>
+              </ul>
+            </div>
+
+            <div class="service-panel" id="service-panel-exames" data-service-panel="exames" hidden>
+              <p class="service-highlight">
+                Rede integrada para exames laboratoriais e diagnósticos por imagem com até 70% de desconto no FortClub.
+              </p>
+              <ul class="directory-grid">
+                <li>Análises Clínicas e Sangue</li>
+                <li>Ultrassonografia Geral e Doppler</li>
+                <li>Raio-X Digital</li>
+                <li>Tomografia Computadorizada</li>
+                <li>Ressonância Magnética</li>
+                <li>Eletrocardiograma e Holter</li>
+                <li>Ecocardiograma</li>
+                <li>Mamografia e Densitometria</li>
+              </ul>
+            </div>
+
+            <div class="service-panel" id="service-panel-odontologia" data-service-panel="odontologia" hidden>
+              <p class="service-highlight">
+                Avaliação odontológica 100% gratuita e tratamentos completos com valores acessíveis para toda a família.
+              </p>
+              <ul class="directory-grid">
+                <li>Avaliação Odontológica Gratuita</li>
+                <li>Limpeza e Prevenção</li>
+                <li>Restaurações e Tratamento de Canal</li>
+                <li>Ortodontia e Alinhadores</li>
+                <li>Implantes Dentários</li>
+                <li>Próteses e Estética Dental</li>
+              </ul>
+            </div>
+
+            <div class="service-panel" id="service-panel-cirurgias" data-service-panel="cirurgias" hidden>
+              <p class="service-highlight">
+                Estrutura de Hospital Dia para procedimentos cirúrgicos com parcelamento facilitado e telemedicina 24 horas pelo FortClub.
+              </p>
+              <ul class="directory-grid">
+                <li>Avaliação Pré-Operatória Completa</li>
+                <li>Cirurgias Eletivas em Hospital Dia</li>
+                <li>Procedimentos Ambulatoriais</li>
+                <li>Parcelamento Facilitado</li>
+                <li>Telemedicina 24h Inclusa no FortClub</li>
+                <li>Receita Digital e Orientações Médicas</li>
+              </ul>
+            </div>
+
+            <div class="services-cta-wrap">
+              <a
+                href="https://wa.me/551732148151?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20atendimento%20na%20FortClin."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Agendar atendimento pelo WhatsApp
+              </a>
+            </div>
+          </div>
+
+          <figure class="services-figure">
+            <img
+              src="img-20261014-102010.webp"
+              alt="Médica atendendo paciente em consultório da FortClin"
+              width="720"
+              height="480"
+              loading="lazy"
+            >
+            <figcaption>Atendimento próximo e humanizado em consultórios equipados para resolver sua necessidade com clareza.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Real Clinic Structure Horizontal Card Carousel -->
+    <section class="section section-tinted" id="estrutura" aria-labelledby="estrutura-title">
+      <div class="container">
+        <div class="carousel-header">
+          <div class="section-header carousel-heading-group">
+            <h2 id="estrutura-title">Conheça nossa estrutura em São José do Rio Preto</h2>
+            <p class="section-intro">
+              Deslize para o lado para ver nossa recepção, consultórios médicos, oftalmologia, odontologia e salas de procedimentos do Hospital Dia.
+            </p>
+          </div>
+
+          <div class="carousel-controls" aria-label="Controles do carrossel de estrutura">
+            <span class="carousel-counter tabular" id="carousel-counter" aria-live="polite">1 / 13</span>
+            <button type="button" class="carousel-btn" id="carousel-prev" aria-label="Foto anterior">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M12.5 15L7.5 10L12.5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <button type="button" class="carousel-btn" id="carousel-next" aria-label="Próxima foto">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M7.5 5L12.5 10L7.5 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div class="carousel-track-wrap">
+        <div
+          class="carousel-track"
+          id="structure-carousel"
+          role="region"
+          aria-roledescription="carrossel"
+          aria-label="Fotos da estrutura da FortClin"
+          tabindex="0"
+        >
+          <article class="structure-card">
+            <img src="img-20261019-082056.webp" alt="Recepção principal da FortClin Hospital Dia com painel de senhas e sala de espera ampla" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Recepção principal</h3>
+              <p>Ambiente amplo, climatizado e organizado com painel de chamadas para agilizar seu atendimento.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-095908.webp" alt="Equipe de recepção atendendo pacientes na FortClin" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Acolhimento ágil</h3>
+              <p>Equipe dedicada na recepção para check-in rápido de consultas, exames e associados FortClub.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-102010.webp" alt="Médica em consulta com paciente em consultório moderno da FortClin" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Consultórios médicos</h3>
+              <p>Atendimento humanizado com especialistas em mais de 30 áreas médicas.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-104459.webp" alt="Médico analisando resultados com paciente em consultório" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Acompanhamento completo</h3>
+              <p>Avaliação detalhada de exames e histórico clínico com tempo dedicado a cada paciente.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-084849.webp" alt="Corredor interno e sala de espera próxima aos consultórios da FortClin" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Espera dos consultórios</h3>
+              <p>Poltronas confortáveis e acesso sinalizado direto às salas de atendimento.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-095443.webp" alt="Consultório de oftalmologia com equipamento digital auto-refrator" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Oftalmologia equipada</h3>
+              <p>Equipamentos digitais modernos para diagnóstico preciso da saúde ocular.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-110334.webp" alt="Médico oftalmologista examinando paciente em lâmpada de fenda" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Exames oftalmológicos</h3>
+              <p>Avaliação minuciosa com biomicroscopia e equipamentos de alta definição.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-110428.webp" alt="Paciente realizando exame de refração ocular na FortClin" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Exame de grau e visão</h3>
+              <p>Refração completa realizada na própria unidade com agendamento descomplicado.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-115256.webp" alt="Dentista realizando atendimento odontológico em paciente na FortClin" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Atendimento odontológico</h3>
+              <p>Avaliação odontológica gratuita e equipe completa para cuidar do seu sorriso.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-093912.webp" alt="Consultório odontológico iluminado e equipado com cadeira moderna" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Consultório de odontologia</h3>
+              <p>Sala dedicada para prevenção, restaurações, ortodontia, próteses e implantes.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-114252.webp" alt="Sala de coleta laboratorial e medicação com poltronas reclináveis" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Sala de coleta e medicação</h3>
+              <p>Poltronas reclináveis e estrutura preparada para coleta de exames e aplicações.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-120755.webp" alt="Sala de procedimentos clínicos e observação do Hospital Dia" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Sala de procedimentos</h3>
+              <p>Estrutura de Hospital Dia equipada para procedimentos ambulatoriais e observação.</p>
+            </div>
+          </article>
+
+          <article class="structure-card">
+            <img src="img-20261014-120639.webp" alt="Sala interna de reuniões e planejamento da equipe FortClin" loading="lazy">
+            <div class="structure-card-body">
+              <h3>Gestão e planejamento</h3>
+              <p>Espaço interno de coordenação clínica voltado à qualidade do atendimento.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Dark Marine Band: How it works (Genuine 3-step sequence) -->
+    <section class="section section-dark" id="como-funciona" aria-labelledby="como-funciona-title">
+      <div class="container">
+        <div class="how-grid">
+          <div class="how-content">
+            <h2 id="como-funciona-title">Como começar a economizar hoje</h2>
+            <ol class="steps-list">
+              <li class="step-item">
+                <span class="step-num tabular" aria-hidden="true">1</span>
+                <div>
+                  <h3>Assine o cartão FortClub por R$ 33/mês</h3>
+                  <p>Faça a pré-adesão online aqui no site ou converse direto com um consultor pelo WhatsApp.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num tabular" aria-hidden="true">2</span>
+                <div>
+                  <h3>Ative sem carência</h3>
+                  <p>Os descontos de até 70% em exames, consultas a partir de R$ 30, avaliação odontológica gratuita e telemedicina 24h ficam liberados sem espera.</p>
+                </div>
+              </li>
+              <li class="step-item">
+                <span class="step-num tabular" aria-hidden="true">3</span>
+                <div>
+                  <h3>Agende na FortClin</h3>
+                  <p>Marque seu horário pelo telefone ou WhatsApp e apresente seu cartão na recepção para pagar o valor de associado.</p>
+                </div>
+              </li>
+            </ol>
+
+            <a href="#fortclub" class="btn btn-primary">Quero meu cartão FortClub</a>
+          </div>
+
+          <figure class="how-figure">
+            <img
+              src="assets/images/family-health.jpg"
+              alt="Família saindo satisfeita após atendimento médico na FortClin"
+              width="720"
+              height="480"
+              loading="lazy"
+            >
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. Location, Hours & FAQ -->
+    <section class="section section-light" id="unidade" aria-labelledby="unidade-title">
+      <div class="container">
+        <div class="section-header">
+          <h2 id="unidade-title">Visite a FortClin em São José do Rio Preto</h2>
+          <p class="section-intro">
+            Atendimento presencial acessível, central dedicada ao FortClub e canais diretos para tirar qualquer dúvida antes da sua consulta.
+          </p>
+        </div>
+
+        <div class="location-faq-grid">
+          <div class="location-info">
+            <dl class="info-list">
+              <div class="info-item">
+                <dt>Unidade de atendimento</dt>
+                <dd>Rua Fritz Jacobs, 1151, Boa Vista, São José do Rio Preto, SP</dd>
+              </div>
+              <div class="info-item">
+                <dt>Central FortClub</dt>
+                <dd>Rua Fritz Jacobs, 1137, Salas 03, 04 e 05, Boa Vista, CEP 15025-500</dd>
+              </div>
+              <div class="info-item">
+                <dt>Sede administrativa</dt>
+                <dd>Rua Prudente de Moraes, 2060, Parque Industrial, CEP 15025-045</dd>
+              </div>
+              <div class="info-item">
+                <dt>Horário de funcionamento</dt>
+                <dd>Segunda a sexta-feira, das 08h às 18h</dd>
+              </div>
+              <div class="info-item">
+                <dt>Telefones e WhatsApp</dt>
+                <dd class="tabular">
+                  Clínica FortClin: <a href="tel:+551732148151" class="inline-link">(17) 3214-8151</a><br>
+                  Central FortClub: <a href="tel:+551732143788" class="inline-link">(17) 3214-3788</a>
+                </dd>
+              </div>
+              <div class="info-item">
+                <dt>E-mail</dt>
+                <dd><a href="mailto:atendimento@fortclin.com.br" class="inline-link">atendimento@fortclin.com.br</a></dd>
+              </div>
+            </dl>
+
+            <a
+              href="https://maps.google.com/?q=Rua+Fritz+Jacobs+1151+Boa+Vista+Sao+Jose+do+Rio+Preto+SP"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+            >
+              Ver rota no Google Maps
+            </a>
+          </div>
+
+          <div class="faq-column">
+            <h3>Dúvidas frequentes</h3>
+            <div class="faq-list">
+              <details open>
+                <summary>O FortClub é um plano de saúde?</summary>
+                <p>Não. O FortClub é um clube de benefícios e assistência em saúde por R$ 33,00 por mês. Ele garante até 70% de desconto em exames e procedimentos, consultas a partir de R$ 30, avaliação odontológica gratuita e telemedicina 24 horas.</p>
+              </details>
+              <details>
+                <summary>Existe carência para começar a usar os descontos?</summary>
+                <p>Não há carência para os benefícios em vida. Após a ativação do cartão, você já pode agendar consultas presenciais, exames com até 70% de desconto e avaliação odontológica gratuita.</p>
+              </details>
+              <details>
+                <summary>Quem posso incluir no plano de R$ 33,00/mês?</summary>
+                <p>O plano único FortClub contempla o titular, cônjuge e filhos dependentes até 18 anos. Caso precise confirmar regras para outros familiares, fale direto com um consultor pelo WhatsApp.</p>
+              </details>
+              <details>
+                <summary>Como agendar a avaliação odontológica gratuita?</summary>
+                <p>Basta entrar em contato pelo WhatsApp da clínica no (17) 3214-8151 ou clicar em "Agendar avaliação gratuita" aqui no site para escolher o melhor dia e horário.</p>
+              </details>
+              <details>
+                <summary>Posso me consultar na FortClin sem ter o cartão FortClub?</summary>
+                <p>Sim, a FortClin também realiza atendimentos particulares avulsos. Porém, já na primeira consulta ou exame o valor economizado com os descontos de até 70% do FortClub costuma compensar vários meses de mensalidade.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="logo.webp" alt="FortClin Hospital Dia" class="footer-logo" width="168" height="52">
+        <p>
+          Clínica popular e Hospital Dia em São José do Rio Preto, oferecendo consultas médicas, exames com até 70% de desconto, avaliação odontológica gratuita e cirurgias com condições especiais pelo cartão FortClub.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Navegação</h3>
+        <ul>
+          <li><a href="#economia">Simulador de economia</a></li>
+          <li><a href="#fortclub">Comprar FortClub (R$ 33/mês)</a></li>
+          <li><a href="#avaliacao-odonto">Avaliação odontológica gratuita</a></li>
+          <li><a href="#estrutura">Nossa estrutura</a></li>
+          <li><a href="#unidade">Unidade e horários</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h3>Canais oficiais</h3>
+        <ul>
+          <li><a href="https://www.instagram.com/fortclinrp/" target="_blank" rel="noopener noreferrer">Instagram @fortclinrp</a></li>
+          <li><a href="https://bio.fortclin.com.br/" target="_blank" rel="noopener noreferrer">Links rápidos FortClin</a></li>
+          <li><a href="https://www.fortclub.com.br/" target="_blank" rel="noopener noreferrer">Portal FortClub</a></li>
+          <li><a href="/admin">Acesso administrativo</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© 2026 FortClin Hospital Dia. São José do Rio Preto, SP. Todos os direitos reservados.</p>
+      <p>O FortClub é um clube de benefícios em saúde e não substitui um plano de saúde regulamentado pela ANS.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile sticky conversion bar (visible only on small screens after hero) -->
+  <div class="mobile-sticky-bar" id="mobile-sticky-bar" aria-label="Ações rápidas" hidden>
+    <a href="#fortclub" class="sticky-primary">Assinar FortClub (R$ 33)</a>
+    <a
+      href="https://wa.me/551732143788?text=Ol%C3%A1!%20Quero%20falar%20com%20um%20consultor%20sobre%20o%20cart%C3%A3o%20FortClub%20de%20R%24%2033%2Fm%C3%AAs."
+      target="_blank"
+      rel="noopener noreferrer"
+      class="sticky-secondary"
+    >
+      Consultor
+    </a>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
